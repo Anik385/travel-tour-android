@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TravelTourApplication">
+
+        <!-- Main/Launcher Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Other Activities (alphabetical order) -->
+        <activity android:name=".activity.BookingActivity" android:exported="false" />
+        <activity android:name=".activity.BookingConfirmationActivity" android:exported="false" />
+        <activity android:name=".activity.ChatActivity" android:exported="false" />
+        <activity android:name=".activity.FlightBookingActivity" android:exported="false" />
+        <activity android:name=".activity.FlightSearchActivity" android:exported="false" />
+        <activity android:name=".activity.HomeActivity" android:exported="false" />
+        <activity android:name=".activity.LoginActivity" android:exported="false" />
+        <activity android:name=".activity.MyBookingsActivity" android:exported="false" />
+        <activity android:name=".activity.PassengerDetailsActivity" android:exported="false" />
+        <activity android:name=".activity.PaymentActivity" android:exported="false" />
+        <activity android:name=".activity.ProfileActivity" android:exported="false" />
+        <activity android:name=".activity.RegisterActivity" android:exported="false" />
+        <activity android:name=".activity.SeatSelectionActivity" android:exported="false" />
+        <activity android:name=".activity.SplashActivity" android:exported="false" />
+        <activity android:name=".activity.SimpleConfirmationActivity" android:exported="false" />
+        <activity android:name=".activity.TourDetailActivity" android:exported="false" />
+        <activity android:name=".activity.TourListActivity" android:exported="false" />
+        <activity android:name=".activity.UserListActivity" android:exported="false" />
+        <activity android:name=".activity.VoucherActivity" android:exported="false" />
+
+        <!-- File Provider -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

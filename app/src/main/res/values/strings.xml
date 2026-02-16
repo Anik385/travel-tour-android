@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Travel Tour Application</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <!-- Common -->
+    <string name="search">Search</string>
+    <string name="search_hint">Search tours or destinations...</string>
+    <string name="view_all">View All</string>
+    <string name="book_now">Book Now</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="loading">Loading...</string>
+    <string name="no_results">No results found</string>
+
+    <!-- Home -->
+    <string name="featured_destinations">Featured Destinations</string>
+    <string name="explore_tours">Explore Tours</string>
+    <string name="search_flights">Search Flights</string>
+    <string name="hot_deals">Hot Deals</string>
+
+    <!-- Tour Details -->
+    <string name="tour_description">Description</string>
+    <string name="inclusions">What\'s Included</string>
+    <string name="itinerary">Itinerary</string>
+    <string name="reviews">Reviews</string>
+
+    <!-- Flight Search -->
+    <string name="from">From</string>
+    <string name="to">To</string>
+    <string name="departure_date">Departure Date</string>
+    <string name="return_date">Return Date</string>
+    <string name="travelers">Travelers</string>
+    <string name="flight_class">Class</string>
+    <string name="search_flights_button">Search Flights</string>
+
+    <!-- Profile -->
+    <string name="my_profile">My Profile</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="settings">Settings</string>
+    <string name="about_us">About Us</string>
+    <string name="contact_us">Contact Us</string>
+    <!-- Add these new strings for registration -->
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="already_have_account">Already have an account? Login here</string>
+    <string name="register_successful">Registration successful!</string>
+    <string name="enter_your_name">Enter your full name</string>
+    <string name="enter_your_email">Enter your email</string>
+    <string name="enter_password">Enter password (min. 6 characters)</string>
+    <string name="re_enter_password">Re-enter your password</string>
+    <string name="enter_phone">Enter your phone number</string>
+
+    <string name="download_voucher">Download Voucher</string>
+    <string name="share_voucher">Share Voucher</string>
+    <string name="booking_voucher">Booking Voucher</string>
+    <string name="voucher_saved">Voucher saved to Downloads folder</string>
+    <string name="no_pdf_viewer">No PDF viewer app found</string>
+</resources>

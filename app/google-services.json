@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "475993218553",
+    "project_id": "traveltour-b95b4",
+    "storage_bucket": "traveltour-b95b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475993218553:android:1408cb3a08f3c28da7f128",
+        "android_client_info": {
+          "package_name": "com.example.traveltourapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAV3mPSsq9abgXtzW3c5V4HL8D2qvYHwao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

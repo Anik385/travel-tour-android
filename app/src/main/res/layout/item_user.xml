@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="?android:attr/selectableItemBackground">
+
+    <!-- Profile Image -->
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/profile_image"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:src="@drawable/ic_profile" />
+
+    <!-- Online Status Indicator -->
+    <View
+        android:id="@+id/online_status"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:layout_alignEnd="@id/profile_image"
+        android:layout_alignBottom="@id/profile_image"
+        android:background="@drawable/circle_online"
+        android:visibility="gone" />
+
+    <!-- User Name -->
+    <TextView
+        android:id="@+id/user_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/profile_image"
+        android:layout_marginStart="16dp"
+        android:text="User Name"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black" />
+
+    <!-- User Badge (Bot/Admin) -->
+    <TextView
+        android:id="@+id/user_badge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/user_name"
+        android:layout_marginStart="8dp"
+        android:text="AI"
+        android:textSize="10sp"
+        android:textColor="@android:color/white"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="2dp"
+        android:visibility="gone" />
+
+    <!-- Last Message -->
+    <TextView
+        android:id="@+id/last_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/user_name"
+        android:layout_toEndOf="@id/profile_image"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:text="Last message preview..."
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+    <!-- Last Message Time -->
+    <TextView
+        android:id="@+id/last_message_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:text="10:30 AM"
+        android:textSize="12sp"
+        android:textColor="@color/text_secondary" />
+
+    <!-- Unread Count Badge -->
+    <TextView
+        android:id="@+id/unread_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignEnd="@id/profile_image"
+        android:layout_alignTop="@id/profile_image"
+        android:text="3"
+        android:textSize="10sp"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:background="@drawable/circle_unread"
+        android:visibility="gone"
+        android:minWidth="18dp"
+        android:minHeight="18dp" />
+
+</RelativeLayout>
